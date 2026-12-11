@@ -9,6 +9,9 @@ This is the portable C of libavutil, not ffmpeg's codecs. Rust does not beat han
 assembly, and a recording on one machine cannot vouch for code written for another CPU, so
 everything target-specific stays in C (see "What stays in C" below).
 
+> [!IMPORTANT]
+> **No crypto token.** This project has no coin or token, and never will. Any token using its name or mine (for example on pump.fun) is not mine: I did not create it, I don't endorse it, and I take no money from it. Don't buy it.
+
 ## License
 
 libavutil is LGPL-2.1-or-later. The Rust in this folder ports it, so it is LGPL-2.1-or-later too
